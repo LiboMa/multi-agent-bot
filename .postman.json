@@ -1,0 +1,9 @@
+{
+  "workspaceId": "6b7e2010-eef8-4472-ac96-e7eae2d2873f",
+  "workspaceName": "Kiro Demo - Automated Testing",
+  "collectionId": "2684245-e1ba4abc-d8e3-41b4-b50f-be4973c647e2",
+  "collectionName": "Kiro Demo API Tests",
+  "environmentId": "2684245-3233a19b-37fd-4623-b589-f03449a42aaf",
+  "environmentName": "Demo - Echo",
+  "notes": "Created via Kiro Postman power. Run tests with: newman run <exported-collection> or from the Postman app."
+}
