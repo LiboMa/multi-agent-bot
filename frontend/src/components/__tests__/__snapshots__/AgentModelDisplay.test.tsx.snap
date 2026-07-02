@@ -1,0 +1,59 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`AgentModelDisplay > matches snapshot 1`] = `
+<div>
+  <div
+    class="agent-model-display"
+    data-testid="agent-model-display"
+  >
+    <div
+      class="agents-section"
+      data-testid="agents-section"
+    >
+      <span
+        class="label"
+      >
+        Agents: 
+      </span>
+      <span
+        class="agent-badge"
+        data-testid="agent-badge"
+      >
+        retrieval
+      </span>
+      <span
+        class="agent-badge"
+        data-testid="agent-badge"
+      >
+        response
+      </span>
+    </div>
+    <div
+      class="models-section"
+      data-testid="models-section"
+    >
+      <span
+        class="label"
+      >
+        Models: 
+      </span>
+      <span
+        class="model-entry"
+        data-testid="model-entry"
+      >
+        retrieval
+        : 
+        gpt-4
+      </span>
+      <span
+        class="model-entry"
+        data-testid="model-entry"
+      >
+        response
+        : 
+        gpt-3.5-turbo
+      </span>
+    </div>
+  </div>
+</div>
+`;

@@ -1,0 +1,21 @@
+{
+  "project_type": "Multi-agent medical device assistant - Python FastAPI backend with React frontend (frontend not yet created)",
+  "language": "TypeScript (frontend), Python (backend)",
+  "build_system": "Vite + npm for frontend; pytest for backend",
+  "test_framework": "Vitest + React Testing Library + @testing-library/jest-dom for frontend component tests and snapshot tests",
+  "build_command": "cd frontend && npm run build",
+  "test_command": "cd frontend && npm test",
+  "verification_instructions": "1. Run 'cd frontend && npm install' to install deps. 2. Run 'npm test' to execute all component tests. 3. Run 'npm run build' to confirm the app compiles.",
+  "snapshot_or_generated_files": null,
+  "setup_instructions": "Node.js 22 available via 'source ~/.nvm/nvm.sh'. Create frontend/ directory at repo root. Use Vite + React + TypeScript template. Install dependencies: react, react-dom, typescript, vitest, @testing-library/react, @testing-library/jest-dom, jsdom.",
+  "environment_constraints": "OPEN_INTERNET - full network access. Node.js v22.22.3 via nvm (must run 'source ~/.nvm/nvm.sh' before node/npm commands). No frontend directory exists yet - must be created from scratch.",
+  "contribution_requirements": "Frontend should be React. Chat interface with message flow, citation display, report generation, agent/model indicators. Tests use React Testing Library + snapshot tests. Design document specifies non-streaming API responses from backend.",
+  "key_patterns": "Backend API returns JSON with fields: session_id, answer, intent, citations (array of {doc_id, file_name, page, section, snippet}), disclaimer (nullable string), agents_used (array of strings), models_used (object), tokens ({input, output, total}). Report endpoint returns ConsultationReport with questions, advice_points, citations, disclaimer.",
+  "relevant_files": [
+    "backend/app/core/models.py",
+    ".kiro/specs/glucose-meter-assistant/design.md",
+    ".kiro/specs/glucose-meter-assistant/tasks.md",
+    ".kiro/steering/structure.md"
+  ],
+  "directory_structure": "multi-agent-bot/ root with backend/ (Python FastAPI) and frontend/ (React, to be created). Backend has app/ with agents/, core/, memory/, rag/ subdirectories and tests/."
+}

@@ -1,0 +1,108 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MessageList > matches snapshot 1`] = `
+<div>
+  <div
+    aria-label="Chat messages"
+    class="message-list"
+    role="log"
+  >
+    <div
+      class="message message-user"
+      data-testid="message-user"
+    >
+      <div
+        class="message-content"
+      >
+        How do I calibrate my glucose meter?
+      </div>
+    </div>
+    <div
+      class="message message-system"
+      data-testid="message-system"
+    >
+      <div
+        class="message-content"
+      >
+        To calibrate your glucose meter, follow these steps...
+      </div>
+      <div
+        class="citation-panel"
+        data-testid="citation-panel"
+      >
+        <button
+          aria-expanded="false"
+          class="citation-toggle"
+        >
+          Sources (
+          1
+          )
+        </button>
+      </div>
+      <div
+        class="agent-model-display"
+        data-testid="agent-model-display"
+      >
+        <div
+          class="agents-section"
+          data-testid="agents-section"
+        >
+          <span
+            class="label"
+          >
+            Agents: 
+          </span>
+          <span
+            class="agent-badge"
+            data-testid="agent-badge"
+          >
+            retrieval
+          </span>
+          <span
+            class="agent-badge"
+            data-testid="agent-badge"
+          >
+            response
+          </span>
+        </div>
+        <div
+          class="models-section"
+          data-testid="models-section"
+        >
+          <span
+            class="label"
+          >
+            Models: 
+          </span>
+          <span
+            class="model-entry"
+            data-testid="model-entry"
+          >
+            retrieval
+            : 
+            gpt-4
+          </span>
+          <span
+            class="model-entry"
+            data-testid="model-entry"
+          >
+            response
+            : 
+            gpt-4
+          </span>
+        </div>
+      </div>
+    </div>
+    <div
+      class="message-loading"
+      data-testid="loading-indicator"
+    >
+      <span
+        class="loading-dots"
+      >
+        Thinking...
+      </span>
+    </div>
+  </div>
+</div>
+`;
