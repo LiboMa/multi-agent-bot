@@ -1,0 +1,133 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.app-header h1 {
+  text-align: center;
+}
+
+.message-list {
+  min-height: 400px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  overflow-y: auto;
+}
+
+.message {
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+
+.message-user {
+  background-color: #e3f2fd;
+  text-align: right;
+}
+
+.message-system {
+  background-color: #f5f5f5;
+  text-align: left;
+}
+
+.message-loading {
+  text-align: center;
+  color: #666;
+  padding: 0.5rem;
+}
+
+.chat-input {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.chat-input button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #1976d2;
+  color: white;
+  cursor: pointer;
+}
+
+.citation-panel {
+  margin-top: 0.5rem;
+}
+
+.citation-toggle {
+  background: none;
+  border: 1px solid #ddd;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.citation-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+}
+
+.citation-item {
+  padding: 0.5rem;
+  border-left: 3px solid #1976d2;
+  margin-bottom: 0.5rem;
+  background-color: #fafafa;
+}
+
+.citation-snippet {
+  font-style: italic;
+  color: #666;
+  margin: 0.25rem 0 0;
+}
+
+.agent-model-display {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.agent-badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  margin-right: 0.25rem;
+  background-color: #e8eaf6;
+  border-radius: 12px;
+  font-size: 0.8rem;
+}
+
+.model-entry {
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+.report-panel {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.report-error {
+  color: #d32f2f;
+  margin-top: 0.5rem;
+}
+
+.report-content {
+  margin-top: 1rem;
+}
+
+.report-content section {
+  margin-bottom: 1rem;
+}

@@ -1,0 +1,56 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CitationPanel > matches snapshot 1`] = `
+<div>
+  <div
+    class="citation-panel"
+    data-testid="citation-panel"
+  >
+    <button
+      aria-expanded="true"
+      class="citation-toggle"
+    >
+      Sources (
+      2
+      )
+    </button>
+    <ul
+      class="citation-list"
+      data-testid="citation-list"
+    >
+      <li
+        class="citation-item"
+      >
+        <strong>
+          user-manual.pdf
+        </strong>
+        <span>
+           - Page 
+          12
+        </span>
+        <span>
+           - 
+          Calibration
+        </span>
+        <p
+          class="citation-snippet"
+        >
+          Insert the calibration strip into the meter.
+        </p>
+      </li>
+      <li
+        class="citation-item"
+      >
+        <strong>
+          faq.pdf
+        </strong>
+        <p
+          class="citation-snippet"
+        >
+          Calibration is recommended every 7 days.
+        </p>
+      </li>
+    </ul>
+  </div>
+</div>
+`;
