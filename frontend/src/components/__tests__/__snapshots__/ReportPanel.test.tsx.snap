@@ -1,0 +1,81 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ReportPanel > matches snapshot with report displayed 1`] = `
+<div>
+  <div
+    class="report-panel"
+    data-testid="report-panel"
+  >
+    <button
+      data-testid="generate-report-btn"
+    >
+      Generate Report
+    </button>
+    <div
+      class="report-content"
+      data-testid="report-content"
+    >
+      <section
+        data-testid="report-questions"
+      >
+        <h3>
+          Questions Discussed
+        </h3>
+        <ul>
+          <li>
+            How to calibrate?
+          </li>
+          <li>
+            When to replace strips?
+          </li>
+        </ul>
+      </section>
+      <section
+        data-testid="report-advice"
+      >
+        <h3>
+          Advice Points
+        </h3>
+        <ul>
+          <li>
+            Calibrate every 7 days
+          </li>
+          <li>
+            Replace strips after expiry date
+          </li>
+        </ul>
+      </section>
+      <section
+        data-testid="report-citations"
+      >
+        <h3>
+          Citations
+        </h3>
+        <div
+          class="citation-panel"
+          data-testid="citation-panel"
+        >
+          <button
+            aria-expanded="false"
+            class="citation-toggle"
+          >
+            Sources (
+            1
+            )
+          </button>
+        </div>
+      </section>
+      <section
+        data-testid="report-disclaimer"
+      >
+        <h3>
+          Disclaimer
+        </h3>
+        <p>
+          This is not medical advice. Consult a healthcare professional.
+        </p>
+      </section>
+    </div>
+  </div>
+</div>
+`;

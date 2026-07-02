@@ -1,0 +1,39 @@
+{
+  "id": "FEAT-001",
+  "type": "feat",
+  "description": "Create the React frontend application with all required components (chat interface, citation display, report generation, agent/model indicators) and comprehensive component tests using React Testing Library + snapshot tests. This is a greenfield implementation - no frontend directory exists yet.",
+  "status": "in_progress",
+  "steps": [
+    "Create frontend/ directory at repo root. Initialize a Vite + React + TypeScript project using 'npm create vite@latest . -- --template react-ts' (run inside frontend/). Install additional dependencies: vitest, @testing-library/react, @testing-library/jest-dom, @testing-library/user-event, jsdom.",
+    "Configure Vitest in vite.config.ts: add test configuration with jsdom environment, globals: true, setupFiles pointing to a test setup file. Create src/test/setup.ts that imports '@testing-library/jest-dom'.",
+    "Create src/types.ts with TypeScript interfaces matching the backend API response shapes: ChatResponse (session_id, answer, intent, citations: SourceCitation[], disclaimer: string|null, agents_used: string[], models_used: Record<string,string>, tokens: {input, output, total}), SourceCitation (doc_id, file_name, page: number|null, section: string|null, snippet), ConsultationReport (session_id, questions: string[], advice_points: string[], citations: SourceCitation[], disclaimer: string), and Message type for UI state.",
+    "Create src/api.ts with functions: sendMessage(sessionId, message) that POSTs to /chat, generateReport(sessionId) that POSTs to /report, exportReport(sessionId) that GETs /report/{sessionId}/export. Use fetch with proper error handling. Support a configurable base URL (default to http://localhost:8000).",
+    "Create src/components/MessageList.tsx: renders a list of messages (user and system) with distinct styling. Shows a loading/progress indicator when a response is pending. Each system message can include citations and agent/model info.",
+    "Create src/components/CitationPanel.tsx: renders expandable citation sources. When citations array is non-empty, shows a clickable 'Sources' section that expands to show each citation (file_name, page/section, snippet). When citations is empty, renders nothing.",
+    "Create src/components/ReportPanel.tsx: provides a 'Generate Report' button. On success, displays the ConsultationReport (questions, advice_points, citations, disclaimer). On error or timeout (30s), shows an error message while preserving the message flow.",
+    "Create src/components/AgentModelDisplay.tsx: shows which agents and models were used for the current response. Renders agents_used as tags/badges and models_used as a simple key-value display.",
+    "Create src/components/ChatInput.tsx: text input with send button, handles empty/whitespace validation on client side.",
+    "Create src/App.tsx: main chat application composing all components. Manages state for messages, current session, loading state, and report.",
+    "Write component tests in src/components/__tests__/MessageList.test.tsx: test message flow rendering (user vs system messages have different styles), progress indicator shows when loading, snapshot test of rendered output.",
+    "Write component tests in src/components/__tests__/CitationPanel.test.tsx: test citations expand on click, test that component renders nothing when citations array is empty, snapshot test.",
+    "Write component tests in src/components/__tests__/ReportPanel.test.tsx: test report entry button exists, test successful report display shows all 4 sections (questions, advice, citations, disclaimer), test error state display, snapshot test.",
+    "Write component tests in src/components/__tests__/AgentModelDisplay.test.tsx: test displays agent names and model info, snapshot test.",
+    "Write component tests in src/components/__tests__/ChatInput.test.tsx: test input and submit behavior, test empty message handling.",
+    "Add 'test' script to package.json: 'vitest run'. Add 'test:watch' script: 'vitest'. Ensure 'npm test' runs all tests and exits with success."
+  ],
+  "acceptance_criteria": [
+    "Running 'cd frontend && npm test' passes all component tests",
+    "Running 'cd frontend && npm run build' completes without errors",
+    "MessageList tests verify user/system message distinct rendering and progress indicator",
+    "CitationPanel tests verify expand behavior and null rendering when no citations",
+    "ReportPanel tests verify report display with all 4 sections and error state",
+    "AgentModelDisplay tests verify agent and model rendering",
+    "Snapshot tests are generated for each major component"
+  ],
+  "verification": [
+    "Run 'source ~/.nvm/nvm.sh && cd /projects/sandbox/multi-agent-bot/frontend && npm test' and confirm all tests pass",
+    "Run 'source ~/.nvm/nvm.sh && cd /projects/sandbox/multi-agent-bot/frontend && npm run build' and confirm build succeeds"
+  ],
+  "blocked_reason": null,
+  "findings": ""
+}
